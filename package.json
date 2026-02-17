@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "generate": "node generate.js"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.16",
+    "tar": "^7.5.9"
+  }
+}
